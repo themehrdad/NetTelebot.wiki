@@ -7,3 +7,5 @@
 [Receiving messages](https://github.com/themehrdad/NetTelebot/wiki/Receiving-messages)
 
 [Sending messages](https://github.com/themehrdad/NetTelebot/wiki/Sending-messages)
+
+[Sending photos](https://github.com/themehrdad/NetTelebot/wiki/Sending-photos)
