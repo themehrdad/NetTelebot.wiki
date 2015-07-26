@@ -53,6 +53,7 @@ static void Main(string[] args)
         CheckInterval = 1000
     };
     client.UpdatesReceived += client_UpdatesReceived;
+    client.GetUpdatesError += client_GetUpdatesError;
     client.StartCheckingUpdates();
 //  Remember your application needs to enter a message loop, 
 //   or otherwise it will be closed and you won't get updates anymore!
@@ -61,5 +62,10 @@ static void Main(string[] args)
 static void client_UpdatesReceived(object sender, TelegramUpdateEventArgs e)
 {
     // messages will be delivered here
+}
+
+static void client_GetUpdatesError(object sender, UnhandledExceptionEventArgs e)
+{
+    Console.WriteLine("Error occured: {0}", ((Exception)e.ExceptionObject).Message);
 }
 ```
