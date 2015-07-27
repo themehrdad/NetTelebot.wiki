@@ -22,5 +22,6 @@ Keyboards are 2 dimensional arrays of strings (Arrays of Arrays of String). An a
 ### Sending custom keyboards
 
 ```C#
-client.SendMessage(chatId, "Please select an option", replyMarkup: keyboardMarkup);
+client.SendMessage(chatId, "Please select an option", 
+    replyMarkup: keyboardMarkup);
 ```
