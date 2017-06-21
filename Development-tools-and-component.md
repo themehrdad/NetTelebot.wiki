@@ -2,6 +2,8 @@ The following tools and components are used for development:
 
 ## For the [main project](https://github.com/themehrdad/NetTelebot):
 
+The main project for the development of the library. In addition to the project, the library consists of an application for testing in debug mode. And the project for unit tests.
+
 For all project target framework is .NETFramework 4
 
 ### Tools
@@ -34,3 +36,5 @@ For [NetTelebot.Tests](https://github.com/themehrdad/NetTelebot/tree/master/NetT
 * [CredentialManagement](http://credentialmanagement.codeplex.com/)
 * [NUnit](http://nunit.org/)
 * NetTelebot add as References from NetTelebot/bin/Debug (or Release) folder
+
+For a [companion project](https://github.com/vertigra/NetTelebotTestApp), the description will be later.
