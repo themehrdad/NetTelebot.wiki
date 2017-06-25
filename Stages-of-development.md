@@ -14,6 +14,8 @@ Release repository is [themehrdad/NetTelebot](https://github.com/themehrdad/NetT
 
 **It is planned to implement**
 
+**Versions are updated for all projects in the solution**
+
 ### Release
 
 Release versions that are published on [nuget.org](https://www.nuget.org/packages/NetTelebot/) and [Release Page](https://github.com/themehrdad/NetTelebot/releases) have version 1.0.x.0 (Assembly and File version).
