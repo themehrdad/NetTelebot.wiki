@@ -1,4 +1,5 @@
 # SendMessage Method
+
 This method sends a text message to a user or group. You can use this message to reply a message from a user.
 
 Minimum required arguments for this method are: chatId (chat_id) and text.

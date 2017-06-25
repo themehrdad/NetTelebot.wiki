@@ -1,4 +1,5 @@
-#Sending a new photo
+# Sending a new photo
+
 If you want to upload a new photo and it does not exist on Telegram servers, you can use the **NewFile** class. 
 **Don't forget to set FileName property. If you don't, the photo will not be sent.**
 
@@ -17,7 +18,8 @@ var photo = new NewFile()
 client.SendPhoto(chatId, photo);
 ```
 
-#Sending an existing photo on Telegram servers
+## Sending an existing photo on Telegram servers
+
 Each file on Telegram servers has an identity string (named: file_id). You can use the **ExistingFile** class to send photos already on Telegram servers.
 
 ```C#

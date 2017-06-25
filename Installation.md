@@ -8,7 +8,7 @@ To install NetTelebot, run the following command in the Package Manager Console
 
 ```cmd
 PM > Install-Package NetTelebot -Version [version number]
-``` 
+```
 
 You can also simply search for NetTelebot in your Nuget Package Manager window and install this package.
 

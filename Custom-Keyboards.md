@@ -1,4 +1,4 @@
-## Custom keyboards
+# Custom keyboards
 
 Custom keyboards are supported by Telegram. [More information](https://core.telegram.org/bots#keyboards)
 
