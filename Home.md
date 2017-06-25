@@ -1,3 +1,3 @@
 Welcome to the NetTelebot wiki!
 
-[Documentation](https://github.com/themehrdad/NetTelebot/wiki/Documentation)
+Select the page you are interested in from the side menu.
