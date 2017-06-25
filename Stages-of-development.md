@@ -1,10 +1,11 @@
-## Schemes
+# Schemes
 
 The development is carried out according to the following schemes:
 
 ![SchemeDevelopment](image/DevelopmentDiagram.png)
 
-Development repository is [vertigra/NetTelebot-2.0](https://github.com/vertigra/NetTelebot-2.0)   
+Development repository is [vertigra/NetTelebot-2.0](https://github.com/vertigra/NetTelebot-2.0)
+
 Release repository is [themehrdad/NetTelebot](https://github.com/themehrdad/NetTelebot)
 
 ## Upgrading versions
@@ -25,7 +26,10 @@ The devel branch in release repository and master branch in development reposito
 
 In the branch with the feature name, there is a development version.
 
+When and how to upgrade versions, look at the diagram
 
-## Where to open the issue and where to send the pull request?
+![HowUpVersionDiagram](image/HowUpVersionDiagram.png)
+
+## Where to open the issue and where to send the pull request
 
 Which is more convenient for you. Preferred devel branch in release repository and master branch in development repository.
