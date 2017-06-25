@@ -7,5 +7,5 @@
 [Custom keyboards](https://github.com/themehrdad/NetTelebot/wiki/Custom-Keyboards)  
 
 **About development**  
-[Development tools and component](Development-tools-and-component.md)  
+[Development tools and component](Development-tools-and-component)  
 [Stages of development](Stages-of-development.md)  
