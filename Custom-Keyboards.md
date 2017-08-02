@@ -5,19 +5,33 @@ Custom keyboards are supported by Telegram. [More information](https://core.tele
 When you send a message to a user, you can specify a custom keyboard. You need to do as follow:
 
 ```C#
-            var line1 = new string[] { "Button 1", "Button 2" };
-            var line2 = new string[] { "Button 3", "Button 4" };
-            var lines = new string[][] { line1, line2 };
-            var keyboardMarkup = new ReplyKeyboardMarkup()
+            KeyboardButton[] lines1 =
             {
-                Keyboard = lines,
-                OneTimeKeyboard = true,
-                ResizeKeyboard = true,
-                Selective = true
+                new KeyboardButton {Text = "Button1"},
+                new KeyboardButton {Text = "Button2"},
+                new KeyboardButton {Text = "Button3"},
+                new KeyboardButton {Text = "Button4"}
             };
+
+            KeyboardButton[] lines2 =
+            {
+                new KeyboardButton {Text = "Button5"},
+                new KeyboardButton {Text = "Button4"}
+            };
+
+            KeyboardButton[][] keyboard =
+            {
+                lines1, lines2
+            };
+
+            ReplyKeyboardMarkup replyMarkup = new ReplyKeyboardMarkup
+            {
+                Keyboard = keyboard,
+            };
+
 ```
 
-Keyboards are 2 dimensional arrays of strings (Arrays of Arrays of String). An array for each line of keys on the keyboard and all lines in an array to define the complete keyboard.
+Keyboards are 2 dimensional arrays of strings (Arrays of Arrays of KeyboardButton). An array for each line of keys on the keyboard and all lines in an array to define the complete keyboard.
 
 ### Sending custom keyboards
 
