@@ -16,6 +16,6 @@ Telegram assigns each user an integer as identifier. This is called user_id.
 
 ## chat_id
 
-When you start a conversation with another user, if it is only you and your fiend who are seeing the messages, chat_id is equal to user_id of the other party.
+**In chat types:** Unique identifier for this chat. This number may be greater than 32 bits and some programming languages may have difficulty/silent defects in interpreting it. But it is smaller than 52 bits, so a signed 64 bit integer or double-precision float type are safe for storing this identifier. Long.
 
-If you are in a "group chat", that group has an identifier and telegram calls it chat_id.
+**In mehods:** Unique identifier for the target chat or username of the target channel (in the format @channelusername). Long or string.
