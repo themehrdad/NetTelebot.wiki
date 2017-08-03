@@ -5,7 +5,7 @@ This method sends a text message to a user or group. You can use this message to
 Minimum required arguments for this method are: chatId (chat_id) and text.
 
 **chatId**: Unique identifier for the target chat or username of the target channel (in the format @channelusername). 
-(Can be long or string).   
+Can be long or string.  
 **text**: your message text.
 
 The sample code below, will receive all messages sent to your bot and will send them a "Hello" message:
