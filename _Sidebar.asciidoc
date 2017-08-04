@@ -7,4 +7,4 @@ https://github.com/themehrdad/NetTelebot/wiki/Sending-Photos[Sending photos] +
 https://github.com/themehrdad/NetTelebot/wiki/Custom-Keyboards[Custom keyboards]
 About development::
   https://github.com/themehrdad/NetTelebot/wiki/Development-tools-and-component[Development tools and component] +
-  https://github.com/themehrdad/NetTelebot/wiki/Stages-of-development[Stages-of-development]
+  https://github.com/themehrdad/NetTelebot/wiki/Stages-of-development[Stages of development]
