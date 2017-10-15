@@ -4,7 +4,8 @@ https://github.com/themehrdad/NetTelebot/wiki/Basics[Basics] +
 https://github.com/themehrdad/NetTelebot/wiki/Receiving-messages[Receiving messages] +
 https://github.com/themehrdad/NetTelebot/wiki/Sending-messages[Sending messages] +
 https://github.com/themehrdad/NetTelebot/wiki/Sending-Photos[Sending photos] +
-https://github.com/themehrdad/NetTelebot/wiki/Custom-Keyboards[Custom keyboards]
+https://github.com/themehrdad/NetTelebot/wiki/Custom-Keyboards[Custom keyboards] +
+https://github.com/themehrdad/NetTelebot/wiki/How-to-run-a-bot-through-a-proxy-server[How use proxy]
 About development::
   https://github.com/themehrdad/NetTelebot/wiki/Development-tools-and-component[Development tools and component] +
   https://github.com/themehrdad/NetTelebot/wiki/Stages-of-development[Stages of development]
