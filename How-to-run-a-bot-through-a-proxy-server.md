@@ -8,4 +8,4 @@ Use proxy connection is very easy. Just call this method when initializing the a
         }
 ```
 
-"http://192.168.1.254:3128/" - replace the address of your proxy server.
+"http://192.168.1.254:3128/" - address of your proxy server.
