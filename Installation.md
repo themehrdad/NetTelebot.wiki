@@ -1,5 +1,3 @@
-# Installation
-
 ## NuGet Package Manager
 
 You can download the latest version of the .nupkg package from [nuget.org](https://www.nuget.org/packages/NetTelebot/) or on the [release](https://github.com/themehrdad/NetTelebot/releases) page of the project
